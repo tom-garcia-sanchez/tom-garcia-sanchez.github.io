@@ -376,10 +376,9 @@
         <p class="georgia-text">
           Since <i>October 2024</i>, I have been a PhD student at <i>IMT Nord Europe</i> (Lille, France), under the supervision of 
           <a href="https://sites.google.com/view/pageprodedavidcoupier/" target="_blank">David Coupier</a> and 
-          <a href="https://tranvietchi59.github.io" target="_blank">Viet Chi Tran</a>.
-          My thesis is titled <i>"The Directed Spanning Forest: coalescence versus dimension"</i>. 
-          The broader research goal is to study natural problems associated with some random geometric
-          graphs such as their number of connected components, scaling limits, and the behavior
+          <a href="https://tranvietchi59.github.io" target="_blank">Viet Chi Tran</a>. The main goal of my thesis 
+          is to study natural problems associated with some random geometric
+          graphs such as their number of connected components and topological ends, scaling limits, and the behavior
           of their infinite paths, including asymptotic directions.
         </p>
         <div class="title">Areas of interrest</div>
@@ -389,13 +388,14 @@
           rules that give rise to rich and complex macroscopic behavior. More concretely, my interests 
           include problems related to <i>stochastic geometry</i>, <i>random graphs</i> and <i>percolation</i>.
         </p>
-        <div class="title">Short CV</div>
+        <div class="title">Curriculum vitae</div>
         <hr />
         <p class="georgia-text">
           I graduated from the <i>École Normale Supérieure</i> (ENS) 
           in Paris and from <i>Université Paris-Saclay</i> in 2024, where I completed 
           the Master 2 program in Probability and Statistics at Orsay. 
-          Prior to that, I was an undergraduate student at <i>Aix-Marseille Université</i>.
+          Prior to that, I was an undergraduate student at <i>Aix-Marseille Université</i>. A detailed CV can be found 
+          <a href="CV_final.pdf" target="_blank">here</a>.
         </p>
         <div class="title">Contact</div>
         <hr/>
@@ -419,25 +419,29 @@
     </div>
     <div class="section-content-wrapper">
       <div class="section-content">
-        <div class="title">Published/Accepted works</div>
-        <hr />
-        <p class="georgia-text">
-          <strong>[A1]</strong> <i>First Passage Percolation with Recovery</i>, joint work with
-          <a href="https://sites.google.com/site/candelleroelisabetta" target="_blank" rel="noopener noreferrer">Elisabetta Candellero</a>.
-          <i>Stochastic Processes and their Applications</i>, Volume 179, article number 104512 (2025). Preprint available on 
-          <a href="https://arxiv.org/abs/2402.03930" target="_blank" rel="noopener noreferrer">arXiv</a>.
-        </p>
         <div class="title">Preprints</div>
         <hr />
         <p class="georgia-text" style="margin-bottom: 1rem;">
-          <strong>[P1]</strong> <i>The Directed Spanning Forest: coalescence versus dimension</i>. Submitted (2025), available on 
-          <a href="https://arxiv.org/abs/2507.13289" target="_blank" rel="noopener noreferrer">arXiv</a>.<br>
-
-          <strong>[P2]</strong> <i>The Radial Spanning Tree is straight in all dimensions</i>. Submitted (2026), available on 
+          <strong>[P5]</strong> <i>Topological end structure of invariant percolations on planar graphs</i>. Preprint available upon request.<br>
+          
+          <strong>[P4]</strong> <i>Connected components and topological ends of stationary planar forests</i>. Submitted (2026), available on
+          <a href="https://arxiv.org/abs/2604.04672" target="_blank" rel="noopener noreferrer">arXiv</a>.<br>
+          
+          <strong>[P3]</strong> <i>The Radial Spanning Tree is straight in all dimensions</i>. Submitted (2026), available on 
           <a href="https://arxiv.org/abs/2601.08667" target="_blank" rel="noopener noreferrer">arXiv</a>.<br>
-
-          <strong>[P3]</strong> <i>Connected components and topological ends of stationary planar forests</i>. Submitted (2026), available on
-          <a href="https://arxiv.org/abs/2604.04672" target="_blank" rel="noopener noreferrer">arXiv</a>.
+        </p>
+        
+        <div class="title">Published/accepted works</div>
+        <hr />
+        <p class="georgia-text">
+          <strong>[A2]</strong> <i>The Directed Spanning Forest: coalescence versus dimension</i>.
+           <i>Electronic Journal of Probability</i>, Volume 31 (2026), article number 184. Preprint available on 
+          <a href="https://arxiv.org/abs/2507.13289" target="_blank" rel="noopener noreferrer">arXiv</a>.<br>
+          
+          <strong>[A1]</strong> <i>First Passage Percolation with Recovery</i>, joint work with
+          <a href="https://sites.google.com/site/candelleroelisabetta" target="_blank" rel="noopener noreferrer">Elisabetta Candellero</a>.
+          <i>Stochastic Processes and their Applications</i>, Volume 179 (2025), article number 104512. Preprint available on 
+          <a href="https://arxiv.org/abs/2402.03930" target="_blank" rel="noopener noreferrer">arXiv</a>.
         </p>
       </div>
     </div>
@@ -457,20 +461,45 @@
       <div class="section-content">
         <div class="title">Some images of my research</div>
         <hr />
+        
         <div class="gallery-item">
-          <img src="fppr_tree.svg" alt="" style="float: left; margin-right: 2rem; width: 45%; max-width: 250px;" />
+          <img src="ust_heatmaps_edges.svg" alt="" style="float: right; margin-left: 1.5rem; width: 45%; max-width: 250px;" />
           <p class="georgia-text">
-            On the left is a simulation of the <i>First Passage Percolation with Recovery</i> process
-            at time \(t=13\) with <i>recovery rate</i> \(\gamma=\frac{1}{2}\) 
-            on a <i>Galton Waston tree</i> with <i>branching distribution</i> \(\mathrm{Bin}(2,\frac{4}{5})\).
+            Consider a random forest (i.e., an acyclic graph) embedded the plane. A natural problem is to understand
+            its topological structure by classifying its connected components (namely, the trees) 
+            according to their number of topological ends, that is, the number of distinct infinite branch they possess. 
+            More precisely, we may study, for each (possibly infinite) \(k\geq0\), the number \(N_k\) of trees in the forest 
+            that admits exactly \(k\) topological ends. In <strong>[P4]</strong>, we establish a complete classification 
+            result under mild assumptions (stationarity and finite edge intensity) 
+            which describes exactly the possibilities for the sequence \((N_k)_{k\geq0}\).
             
-            The black edges show the <i>infected cluster</i> reached by the standard <i>first-passage percolation</i> process (with rate \(1\))
-            spreading from the root by time \(t\). Red vertices mark individuals whose <i>recovery clocks</i> (running at rate \(\gamma\)) 
-            were triggered upon infection by time \(t\), but had not yet rung.
+            To the right is a simulation of the <i>Uniform Spanning Forest</i> (USF) of \(\mathbb Z^2\),
+            a random graph obtained as the weak limit of uniform spanning tree in boxes of the \(\mathbb Z^2\) 
+            lattice whose side lengths tend to infinity. This object falls within the scope of our result and is well-understood. 
+            In particular, it is know that the USF of \(\mathbb Z^2\) is almost surely a single one-ended tree,
+            which allow one to orient its edge toward the unique topological end. In the picture, 
+            the edge brightness is modulated by the distance from the furthest descendant leaves,
+            which helps visualize the fractal-like structure of the object.
+          </p>
+        </div>
 
-            In <strong>[A1]</strong>, we introduce and analyze this 
-            original model, where a recovery mechanism runs independently on top of a first-passage percolation process, 
-            deriving asymptotics for the size of red components as \(t\to\infty\).
+        <div class="gallery-item">
+          <img src="fig_perco3.pdf" alt="" style="float: left; margin-right: 2rem; width: 45%; max-width: 250px;" />
+          <p class="georgia-text">
+            One may study the classification problem described above in a different context. 
+            Fix a simple connected graph \(X\) that is countably infinite but locally finite (that is, vertices have finite degrees). 
+            Consider a <i>percolation</i> \(\omega\) on \(X\) (that is, a random subgraph of \(X\)). Assume \(\omega\) and \(X\) 
+            satisfy some natural homogeneity assumptions (namely quasi-transitivity, unimodularity, and invariance in law). It is classical 
+            that in that case, almost surely, all the <i>infinite clusters</i> of \(\omega\) have \(1\), \(2\), or \(\infty\) many ends.
+            As such, a natural problem is to determine the possible values for the triple \((N_1, N_2, N_\infty)\), where \(N_k\) denotes 
+            the (random) number of \(k\)-ended clusters in \(\omega\) for each \(k\in\{1,2,\infty\}\). If \(\omega\) is the standard 
+            <i>Bernoulli bond percolation</i> on \(X\), it is known that we have almost surely either no infinite clusters, 
+            a unique cluster with one end, or infinitely many \(\infty\)-ended clusters. By contrast, under the more general assumption 
+            considered here on \(\omega\), there is more flexibility. This is illustrated by 
+            the picture on the left, which represent a simulation of an acyclic percolation satisfying the required assumptions that has
+            infinitely many one- and two-ended connected components (in thin black and light gray, respectively), and a unique \(\infty\)-ended one (in bold black).
+            Still, without any planarity constraint on \(X\), a general classification can be obtained using standard arguments. In <strong>[P5]</strong>, 
+            we establish a complete classification under an additional planarity assumption, distiguishing between <i>amenable</i> and <i>nonamenabel</i> graphs.
           </p>
         </div>
 
@@ -485,8 +514,8 @@
             A natural question is whether the DSF forms a single tree, 
             meaning that all directed paths eventually coalesce, or whether it consists of several disjoint trees.
 
-            In <strong>[P1]</strong>, we address this question in arbitrary dimension 
-            obtaining that the DSF is almost surely a tree when \(d \leq 3\), 
+            In <strong>[A2]</strong>, we address this question in arbitrary dimension 
+            obtaining that the DSF is almost surely a tree when \(d\leq 3\), 
             and that it consists of infinitely many disjoint trees when \(d \geq 4\).
 
             On the right is a simulation of the 2-dimensional DSF in a finite box. 
@@ -504,13 +533,14 @@
             that lies closer to 0 than \(x\), with respect to the Euclidean distance. 
             By construction, it forms almost surely a tree rooted at 0. A natural question is whether infinite branches exists and are asymptotically directed. 
             
-            In <strong>[P2]</strong>, we establish that
+            In <strong>[P3]</strong>, we establish that
             the RST is almost surely <i>straight</i> in any dimension, meaning that the angular spread of its sub-trees vanishes as their sub-roots
-            goes to infinity. This notion of <i>straightness</i>, introduced by Howard and Newman in 2001, allow to obtain that with probability one,
+            goes to infinity. This notion of <i>straightness</i>  allow to obtain that with probability one,
             all infinite branches are asymptotically directed, every possibility is attained, and directions reached 
             by multiple infinite branches form a dense subset of \(\mathbb S^{d-1}\). 
             
-            On the left is a simulation of the 2-dimentional RST in a finite ball around the origin. Edges appear in light gray, with thickness decreasing with length. In red are highlighted some sub-trees exiting the displayed
+            On the left is a simulation of the 2-dimentional RST in a finite ball around the origin. Edges appear in light gray, 
+            and thickness decreases with length. In red are highlighted some sub-trees exiting the displayed
             area, contained within translucent red cones pointing toward their sub-roots, with arbitrarily chosen
             apertures that appear to decrease to 0 with the distance to the origin, suggesting straightness.
             In black are highlighted some finite sub-trees remaining within the area, illustrating that RST
@@ -519,57 +549,54 @@
         </div>
 
         <div class="gallery-item">
-          <img src="ust_heatmaps_edges.svg" alt="" style="float: right; margin-left: 1.5rem; width: 45%; max-width: 250px;" />
+          <img src="fppr_tree.svg" alt="" style="float: right; margin-left: 2rem; width: 45%; max-width: 250px;" />
           <p class="georgia-text">
-            Consider a random forest (i.e., an acyclic graph) embedded the plane. A natural problem is to understand
-            its topological structure by classifying its connected components of the forest (namely, the trees) 
-            according to their number of topological ends, that is, the number of distinct infinite branch they possess. 
-            More precisely, we may study, for each (possibly infinite) \(k\geq0\), the number \(N_k\) of trees in the forest 
-            that admits exactly \(k\) topological ends. In <strong>[P3]</strong>, we establish a complete classification 
-            result under mild assumptions (specifically non-crossing property, stationarity, and finite edge intensity) 
-            which describes exactly the possibilities for the sequence \((N_k)_{k\geq0}\).
+            On the right is a simulation of the <i>First Passage Percolation with Recovery</i> process
+            at time \(t=13\) with <i>recovery rate</i> \(\gamma=\frac{1}{2}\) 
+            on a <i>Galton Waston tree</i> with <i>branching distribution</i> \(\mathrm{Bin}(2,\frac{4}{5})\).
             
-            To the right is a simulation of the <i>Uniform Spanning Forest</i> (USF) of \(\mathbb Z^2\),
-            a random graph obtained as the weak limit of uniform spanning tree in boxes of the \(\mathbb Z^2\) 
-            lattice whose side lengths tend to infinity. This object falls within the scope of our result and is well-understood. 
-            In particular, it is know that the USF of \(\mathbb Z^2\) is almost surely a single one-ended tree,
-            which allow one to orient its edge toward the unique topological end. In the picture, 
-            the edge brightness is modulated by the distance from the furthest descendant leaves,
-            which helps visualize the fractal-like structure of the object.
+            The black edges show the <i>infected cluster</i> reached by the standard <i>first-passage percolation</i> process (with rate \(1\))
+            spreading from the root by time \(t\). Red vertices mark individuals whose <i>recovery clocks</i> (running at rate \(\gamma\)) 
+            were triggered upon infection by time \(t\), but had not yet rung.
 
+            In <strong>[A1]</strong>, we introduce and analyze this 
+            original model, where a recovery mechanism runs independently on top of a first-passage percolation process, 
+            deriving asymptotics for the size of red connected components as \(t\to\infty\).
           </p>
         </div>
 
-        <!--<div class="title">Other pictures</div>
+        <div class="title">Other pictures</div>
         <hr />
 
         <div class="gallery-item">
           <img src="mountains.png" alt="" style="float: left; margin-right: 2rem; width: 45%; max-width: 250px;" />
           <p class="georgia-text">
-            To the left is the background image of the website: a landscape obtained via <i>procedural generation</i>.
+            To the left is the background image of the website: a <i>procedurally generated</i> landscape, rendered using a homemade 3D engine. The entire scene is composed of solid triangles. 
+            The water effect is achieved through post-processing: each pixel's color is modulated according to its oriented distance from the zero-level surface, 
+            along the corresponding viewing direction, using an exponential absorption model. Shadows are computed by rendering the scene from the light source's perspective, 
+            allowing to determine which pixels are illuminated. The exposure of each pixel is then weighted by the dot product between the corresponding triangle's
+            normal vector and the light direction. Finally, this factor is used to saturate the red, green, and blue channels through different interpolation schemes,
+            producing a visual impression of a warm light source. As for scene generation, all the major features, including the height map or the tree clusters, 
+            are derived from multiple layers of 2D <i>Perlin noise</i>, a model of a smooth, continuous random field that is widely used in procedural generation.
           </p>
         </div>
 
         <div class="gallery-item">
           <img src="newton.png" alt="" style="float: right; margin-left: 1.5rem; width: 45%; max-width: 250px;" />
           <p class="georgia-text">
-            The <i>Directed Spanning Forest</i> (DSF) of dimension \(d\geq 2\) is a random geometric graph whose vertex set is given by a 
-            <i>homogeneous Poisson point process</i> \(\mathcal N\) in \(\mathbb R^d\) and whose <i>edges</i> 
-            consist of all pairs \((x, y)\in\mathcal N^2\) such that \(y\) is the closest point 
-            to \(x\) in \(\mathcal N\) with a strictly larger \(e_d\) coordinate. 
-            The DSF has a natural <i>forest</i> structure: it is a collection of <i>unrooted directed trees</i>. 
-            A natural question is whether the DSF forms a single tree, 
-            meaning that all directed paths eventually coalesce, or whether it consists of several disjoint trees.
-
-            In <strong>[P1]</strong>, we address this question in arbitrary dimension 
-            obtaining that the DSF is almost surely a tree when \(d \leq 3\), 
-            and that it consists of infinitely many disjoint trees when \(d \geq 4\).
-
-            On the right is a simulation of the 2-dimensional DSF in a finite box. 
-            In grey are represented its edges, while in red are highlighted 
-            the infinite paths starting from some vertices located below the bottom of the displayed area.
+            Given a polynomial function \(f:\mathbb C\to\mathbb C\) of degree at least \(2\), one practical way for approximating its roots is the <i>Newton's method</i>.
+            Specifically, we define the map
+              \[\phi:z\mapsto z-\frac{f(z)}{f'(z)},\]
+            choose an initial point \(u_0\in\mathbb C\), and construct the sequence \((u_n){n\geq 0}\) by iterating \(\phi\), that is, setting \(u_{n+1}=\phi(u_n)\) for each \(n\geq0\).
+            Then, provided that \(u_0\) is sufficiently close to a root of \(f\), the sequence is guaranteed to converge to it. By assigning a different color to the basin of attraction of each root,
+            one can visualize the dynamics of Newton's method in the complex plane. The resulting images are fractal in nature beyond trivial cases. The figure on the right shows such a visualization for
+              \[f(z)=z^3+(-0.7055+1.61i)z-0.2945-1.61i.\]
+            The image is centered at the origin, which is the barycenter of the three distinct roots of \(f\). Their respective basins of attraction are shown in red, green, and blue. 
+            Initial points for which the method fails to converge are shown in black. Here, in addition to its color, each point \(u_n\in\mathbb C\) for which the method converges is 
+            assigned a height determined by a fixed increasing function of the quantity \(\sum_{n\geq0}|u_n-r|\), where \(r=\lim_{n\to\infty}u_n\). 
+            This height field is then used to illuminate the scene by computing the dot product of the surface normal with a fixed vector.
           </p>
-        </div>-->
+        </div>
 
       </div>
     </div>
@@ -586,7 +613,7 @@
   </div>
   <footer class="footer-strip" style="background-color: black; color:white; height: 30px;">
     <div style="text-align: right; transform: translateY(0.25rem); margin-right:2rem;">
-      <i>Last updated on April 2026</i>
+      <i>Last updated on December 2026</i>
     </div>
   </footer>
 
